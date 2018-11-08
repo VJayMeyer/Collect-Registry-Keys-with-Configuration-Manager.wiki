@@ -36,7 +36,7 @@ Step 1 - MOF File Import
 
 1. Under the Administration node. Modify the client settings, Hardware Inventory and select Set Classes.
 
-![](https://ibb.co/eABqDV)
+![](http://www.esebenza.com/wp-content/uploads/2015/01/Registry-Final-Result.png)
 
 2. Select Import and choose the CM_RegistryValues.mof file from the zip above.
 
