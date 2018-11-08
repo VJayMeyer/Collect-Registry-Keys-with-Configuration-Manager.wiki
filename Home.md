@@ -1,1 +1,1 @@
-Welcome to the Collect-Registry-Keys-with-Configuration-Manager wiki!
+See the configuration page for steps on deploying the solution.
